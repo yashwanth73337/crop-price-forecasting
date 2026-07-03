@@ -1,0 +1,8 @@
+crop-forecast-venv/
+__pycache__/
+*.pyc
+config.py
+data/raw/*.csv
+data/processed/*.csv
+!data/processed/xgb_model.json
+.ipynb_checkpoints/
